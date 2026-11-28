@@ -1,5 +1,11 @@
-# Abdullah Tahir
-### Full Stack AI Engineer
+
+<p align="center">
+  <img src="assets/main.gif" width="100%" alt="Abdullah Tahir, Full Stack AI Engineer" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Itim&size=40&duration=2000&pause=3000&color=E0DFF1&center=true&repeat=false&width=600&height=60&lines=Hi%2C+I'm+Abdullah+%F0%9F%91%8B" alt="Typing greeting" />
+</p>
 
 I build full-stack and AI-powered applications for healthcare, hiring, marketplaces, and real-time communication: web apps, mobile apps, REST APIs, and the AI features that sit on top of them.
 
