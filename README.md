@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/main.gif" width="70%" alt="Abdullah Tahir, Full Stack AI Engineer" />
+  <img src="assets/main.gif" width="35%" alt="Abdullah Tahir, Full Stack AI Engineer" />
 </p>
 
 <p align="center">
