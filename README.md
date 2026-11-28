@@ -57,8 +57,6 @@ An AI assistant extracts booking details from chat, then a layered backend (Rout
 ## Let's talk
 Have an idea, an existing app that needs work, or a backend that needs attention? Tell me what you're building and what you already have, and I'll reply with how I'd approach it and a rough timeline.
 
-LinkedIn · [Email](mailto:[your email])
-
 <!--
 **AbdullahTahir-1042/AbdullahTahir-1042** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
