@@ -34,19 +34,19 @@ Candidates need fair, consistent evaluation. The platform scores candidates acro
 **QuiVikme: service marketplace** · Mobile
 Customers and providers need to find each other quickly. A Flutter and Node.js marketplace serving 1,000+ users, with 10 km provider matching, live Google Maps tracking, Razorpay payments, subscription management with a 45-day grace period, and 3 languages.
 
-**[CollabMeet](https://github.com/AbdullahTahir-1042/CollabMeet): chat and video meetings** · Real-time
+**CollabMeet: chat and video meetings** · Real-time
 Chat opens only after a request is accepted, and meetings can be instant or scheduled, for up to 4 participants, with video, audio, screen sharing, and in-meeting chat. Scheduled rooms stay locked until their start time. Built on the MERN stack with Socket.IO and WebRTC.
 
 **Slotly: AI booking application** · AI and backend
 An AI assistant extracts booking details from chat, then a layered backend (Routes, Schemas, Services, Repositories, PostgreSQL) validates, asks for confirmation, and commits the booking. Secured with JWT, bcrypt, Zod, Helmet, and rate limiting.
 
 ## Tech stack
-**Frontend:** React, Redux, JavaScript, TypeScript, Material UI, Tailwind CSS
-**Backend:** Node.js, Express, Python, Django, REST APIs
-**Mobile:** Flutter, Dart
-**Databases:** PostgreSQL, MongoDB, MySQL, SQL Server, Firebase, Supabase, Prisma
-**AI and real-time:** LLM integration, RAG, YOLOv8, MediaPipe, Socket.IO, WebRTC
-**Tools:** Docker, Git, GitHub, Judge0
+- **Frontend:** React, Redux, JavaScript, TypeScript, Material UI, Tailwind CSS
+- **Backend:** Node.js, Express, Python, Django, REST APIs
+- **Mobile:** Flutter, Dart
+- **Databases:** PostgreSQL, MongoDB, MySQL, SQL Server, Firebase, Supabase, Prisma
+- **AI and real-time:** LLM integration, RAG, YOLOv8, MediaPipe, Socket.IO, WebRTC
+- **Tools:** Docker, Git, GitHub, Judge0
 
 ## How I work
 1. **Plan first.** A short call, then a written scope with milestones and a clear definition of done.
@@ -57,13 +57,8 @@ An AI assistant extracts booking details from chat, then a layered backend (Rout
 ## Let's talk
 Have an idea, an existing app that needs work, or a backend that needs attention? Tell me what you're building and what you already have, and I'll reply with how I'd approach it and a rough timeline.
 
-[LinkedIn]([your LinkedIn URL]) · [Email](mailto:[your email])
+LinkedIn · [Email](mailto:[your email])
 
-## GitHub stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AbdullahTahir-1042&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahTahir-1042&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 <!--
 **AbdullahTahir-1042/AbdullahTahir-1042** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
